@@ -1,0 +1,31 @@
+{
+  "classes": [
+    "road",
+    "sidewalk",
+    "building",
+    "fence",
+    "traffic light",
+    "vegetation",
+    "sky",
+    "person",
+    "car",
+    "bus",
+    "truck",
+    "bicycle",
+    "motorcycle"
+  ],
+  "n_images": 8,
+  "passes": 7,
+  "pilot_seconds": [
+    105.59651922599994,
+    110.03626135700006
+  ],
+  "model": "FunAILab/Open-Vision-Banana",
+  "checkpoint": "final_models/4B/zeroshot/checkpoint-87500-95000-w25/transformer",
+  "torch": "2.11.0+cu130",
+  "diffusers": "0.42.0",
+  "transformers": "5.20.2",
+  "device": "Tesla T4",
+  "elapsed_note": "per-pass inference only",
+  "metric": "dataset pooled class IoU; GT void ignored; prediction void counts as false negative; mean over classes with nonzero union"
+}

@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+output/
+data/
+data_sel/
+data_dl/
+*.jpg
+example_image.png
+example_gt.png
+example_vote_*.png
+results/grid.png
+results/example_*.png
+.cache/

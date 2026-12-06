@@ -1,0 +1,13 @@
+# Scoring and charts for the reported run. The measured session used
+# Python 3.13, PyTorch 2.11.0+cu130, diffusers 0.42.0, transformers 5.20.2.
+# Install a CUDA build of torch separately if you want to rerun run.py.
+pillow
+matplotlib
+numpy
+diffusers==0.42.0
+transformers==5.20.2
+accelerate
+safetensors
+
+pyarrow
+torch
